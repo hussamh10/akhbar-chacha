@@ -1,0 +1,19 @@
+# Top-level deps. Versions pinned to what was validated against the prod batch.
+# Install with `uv pip install -r requirements.txt` inside a Python 3.12 venv.
+#
+# torch / torchaudio ship with bundled CUDA wheels; if your GPU stack needs a
+# different CUDA, swap the +cu128 builds for the matching index URL from
+# https://pytorch.org/get-started/locally/.
+
+faster-whisper==1.2.1
+ctranslate2==4.7.1
+pyannote.audio==4.0.4
+torch==2.11.0
+torchaudio==2.11.0
+soundfile==0.13.1
+numpy==2.2.6
+
+# Pulled transitively but pin them in case the resolver wanders:
+huggingface-hub==1.14.0
+transformers==5.8.0
+accelerate==1.13.0
